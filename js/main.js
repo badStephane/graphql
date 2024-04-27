@@ -109,6 +109,7 @@ async function fetchData() {
             user {
             lastName
             firstName
+            email
           }
         }`
     };
@@ -120,6 +121,7 @@ async function fetchData() {
     }
     user.firstName = dataUserInfo.data.user[0].firstName;
     user.lastName = dataUserInfo.data.user[0].lastName;
+    user.email = dataUserInfo.data.user[0].email;
 
     // requéte du level 
     const queryuserLevel = {

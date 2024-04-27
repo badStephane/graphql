@@ -26,7 +26,11 @@ export function MAJpage(user) {
     divName.className = 'divName';
     let name = document.createElement('h3');
     name.textContent = user.firstName + ' ' + user.lastName;
+    let email = document.createElement('h4');
+    email.className = 'email'
+    email.textContent = user.email
     divName.appendChild(name);
+    divName.appendChild(email);
     divInfo.appendChild(divName);
 
     // utilisateur + xp max

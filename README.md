@@ -21,4 +21,4 @@ Utilisation des languages/librairies suivantes : `JavaScript`, `HTML` et `CSS`
 
 ### Authors
 _______
-+ Fabien OLIVIER
++ <a href="https://learn.zone01dakar.sn/git/sbadiane" target="blank">Stephane Badiane</a>
