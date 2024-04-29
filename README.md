@@ -12,8 +12,8 @@ _______
 
 ### Usage
 _______
-Page hébergé via <a href="https://pages.github.com" target="blank">GitHub Pages</a><br>
-Lien d'accées : <a href="https://f-olivier.github.io/GraphQL_Zone01/" target="blank">https://f-olivier.github.io/GraphQL_Zone01/</a>
+Page hébergé via <a href="https://www.netlify.com/" target="blank">Netlify</a><br>
+Lien d'accées : <a href="https://sbadiane-graphql.netlify.app/" target="blank">https://sbadiane-graphql.netlify.app/</a>
 
 ### Dépendance
 _______

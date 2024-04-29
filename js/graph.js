@@ -26,10 +26,10 @@ export function MAJpage(user) {
     divName.className = 'divName';
     let name = document.createElement('h3');
     name.textContent = user.firstName + ' ' + user.lastName;
+    divName.appendChild(name);
     let email = document.createElement('h4');
     email.className = 'email'
     email.textContent = user.email
-    divName.appendChild(name);
     divName.appendChild(email);
     divInfo.appendChild(divName);
 
@@ -94,7 +94,7 @@ export function MAJpage(user) {
     XPreceived.innerHTML = '⬇️ Received &nbsp;&nbsp; ' + Math.round(user.XPdown / 10000) / 100 + ' MB';
     divaudit.appendChild(XPreceived);
     let ratio = document.createElement('div');
-    ratio.innerHTML = 'ℹ️ Audit ratio &nbsp;' + Math.round((user.XPdown / user.XPup)).toFixed(1);
+    ratio.innerHTML = 'ℹ️ Audit ratio &nbsp;' + (user.auditRatio).toFixed(1);
     divaudit.appendChild(ratio);
     divUser.appendChild(divaudit);
 
