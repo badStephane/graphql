@@ -6,10 +6,6 @@ L'objectif de ce projet est d'apprendre le langage de requête GraphQL, en créa
 Pour accéder à mes données, j'ai créé une page de connexion puis une page de profils avec les données accessibles via mon compte.
 Le projet demande la création de <a href="https://developer.mozilla.org/en-US/docs/Web/SVG" target="blank">graphique svg</a>.
 
-### Image
-_______
-<img src="./screen.png">
-
 ### Usage
 _______
 Page hébergé via <a href="https://www.netlify.com/" target="blank">Netlify</a><br>
