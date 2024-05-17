@@ -5,7 +5,7 @@ const endpoint =  "https://learn.zone01dakar.sn/api/graphql-engine/v1/graphql";
 
 
 
-export async function isAuth () {
+export async function   isAuth () {
     const queryuserInfo = {
         "query": `
         {
@@ -95,15 +95,15 @@ export function home() {
 
 home();
 
+
 export function connexion() {
     // Requete connexion :
     // https://learn.zone01dakar.sn/api/auth/signin
-    // username:password base64 encoding
     var dataEncodedStringBtoA = btoa(document.getElementById('inputuser').value + ':' + document.getElementById('inputpassword').value)
     fetch(('https://learn.zone01dakar.sn/api/auth/signin'), {
         method: 'POST',
         headers: {
-            'Authorization': 'Bearer' + dataEncodedStringBtoA
+            'Authorization': 'Bearer ' + dataEncodedStringBtoA
         },
     })
         .then(response => {
@@ -121,13 +121,15 @@ export function connexion() {
             return response.json();
         })
         .then(data => {
-            localStorage.setItem('auth', data);
-            fetchData();
+            localStorage.setItem('auth', data); // Stockez le jeton reçu
+            fetchData()
+            window.location.reload(); // Rechargez la page après connexion
         })
         .catch(error => {
             console.error('Erreur lors de la récupération des données:', error);
         });
 }
+
 
 const auth = localStorage.getItem('auth');
 const options  = {
